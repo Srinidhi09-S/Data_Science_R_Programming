@@ -1,2 +1,2 @@
 # Data_Science_R_Programming
-R programming supports the analysis of project-related datasets and helps generate meaningful insights through statistical methods and graphical representations.
+**R Programming:** This repository contains Data Science experiments using R programming. It covers data importing, data preprocessing, statistical analysis, data visualization, data manipulation, and various statistical and machine learning techniques.
